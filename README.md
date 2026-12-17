@@ -92,7 +92,7 @@ Tools are developed iteratively, reflecting a real-world development lifecycle f
 ## Setup
 
 ```bash
-git clone https://github.com/[yourusername]/python-security-tools.git
+git clone https://github.com/millie-altman/python-security-tools.git
 cd python-security-tools
 pip install -r requirements.txt
 ```

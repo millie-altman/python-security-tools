@@ -1,4 +1,4 @@
-###
+"""
 Phishing Detection & URL Risk Analysis Tool
 
 Author: Millie Altman
@@ -6,7 +6,7 @@ Description: This script analyzes URLs for common phishing indicators such as su
 IP-based domains and URL shorteners.
 
 The tool assigns a risk score and provides warnings for potentially malicious links. 
-###
+"""
 
 import re
 from urllib.parse import urlparse

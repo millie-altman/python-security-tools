@@ -1,4 +1,3 @@
-cat << 'EOF' > ip_enrich.py
 import os
 import sys
 import requests
@@ -26,4 +25,3 @@ def check_ip():
 
 if __name__ == "__main__":
     check_ip()
-EOF

@@ -41,7 +41,7 @@ Headers from the phishing email sent to `j.smith@bluestripetech.com` were analyz
 
 ```bash
 # Run the script
-python header_analysis_script.py
+python header-analysis-script.py
 
 # Paste raw email headers at the prompt
 # Type END on a new line when finished

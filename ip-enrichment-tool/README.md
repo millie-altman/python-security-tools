@@ -25,7 +25,7 @@ Developed during threat intelligence enrichment operations in the [CTI Research 
 ```
 Suspicious IP flagged in Wazuh alert
               ↓
-python3 ip_enrich.py <IP_ADDRESS>
+python3 ip-enrich.py <IP_ADDRESS>
               ↓
 AbuseIPDB returns: confidence score / country / ISP
               ↓
@@ -41,7 +41,7 @@ Analyst assessment → document in investigation notes
 export ABUSEIPDB_API_KEY="your_api_key_here"
 
 # Run lookup against target IP
-python3 ip_enrich.py <TARGET_IP>
+python3 ip-enrich.py <TARGET_IP>
 ```
 
 **Get a free AbuseIPDB API key:** [abuseipdb.com](https://www.abuseipdb.com)
