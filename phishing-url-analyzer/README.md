@@ -1,4 +1,6 @@
 # Phishing URL Analyzer
+
+> 📖 **Write-up on Cyber Grad Chronicles:** [Phishing URL Analyzer Field Notes](https://cybergradchronicles.com/research/phishing-url-analyzer-field-notes)
 ## CTI Analyst Tool | URL Risk Scoring | Domain Intelligence | Phishing Triage
 
 **Author:** Millie Altman

@@ -1,4 +1,6 @@
 # IP Enrichment Tool
+
+> 📖 **Write-up on Cyber Grad Chronicles:** [IP Enrichment Tool Field Notes](https://cybergradchronicles.com/research/ip-enrichment-tool-field-notes)
 ## CTI Analyst Tool | AbuseIPDB API | IOC Reputation Lookup
 
 **Author:** Millie Altman

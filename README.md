@@ -1,5 +1,7 @@
 # Python Security Tools
 
+> 📖 **Write-up on Cyber Grad Chronicles:** [Python Security Tools](https://cybergradchronicles.com/research/python-security-tools)
+
 **Analyst & Developer:** Millie Altman
 
 ![Python](https://img.shields.io/badge/Language-Python%203.x-blue)

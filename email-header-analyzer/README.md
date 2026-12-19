@@ -1,4 +1,6 @@
 # Email Header Analyzer
+
+> 📖 **Write-up on Cyber Grad Chronicles:** [Email Header Analyzer Field Notes](https://cybergradchronicles.com/research/email-header-analyzer-field-notes)
 ## CTI Analyst Tool | SPF / DKIM / DMARC Inspection | Sender Infrastructure Analysis
 
 **Author:** Millie Altman
